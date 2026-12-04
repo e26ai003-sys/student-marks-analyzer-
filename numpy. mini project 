@@ -1,0 +1,42 @@
+import numpy as np
+
+marks = np.array([85, 72, 90, 65, 48])
+
+print("Student Marks:", marks)
+total = np.sum(marks)
+print("Total Marks:", total)
+average = np.mean(marks)
+print("Average Marks:", average)
+above_average = marks[marks > average]
+
+print("Above Average Marks:", above_average)
+below_average = marks[marks < average]
+print("below average marks:",below_average)
+highest = np.max(marks)
+lowest = np.min(marks)
+
+print("Highest Marks:", highest)
+print("Lowest Marks:", lowest)
+passed = np.sum(marks >= 50)
+failed = np.sum(marks < 50)
+
+print("Passed:", passed)
+print("Failed:", failed)
+grades = np.where(marks >= 90, "A",
+         np.where(marks >= 80, "B",
+         np.where(marks >= 70, "C",
+         np.where(marks >= 50, "D", "Fail"))))
+
+print("Grades:", grades)
+print("===== STUDENT MARKS ANALYZER =====")
+
+print("Marks:", marks)
+print("Total:", total)
+print("Average:", average)
+print("Highest:", highest)
+print("Lowest:", lowest)
+print("Passed:", passed)
+print("Failed:", failed)
+print("Above Average:", above_average)
+print("Below Average:", below_average)
+print("Grades:", grades)
